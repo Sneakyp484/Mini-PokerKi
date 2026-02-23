@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Texas Hold'em Mini KI</title>
+    <style>
+        body { font-family: Arial; max-width: 600px; margin: 40px auto; }
+        input, button { width: 100%; margin: 6px 0; padding: 8px; }
+        .result { margin-top: 20px; font-size: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<h2>Texas Hold'em Mini KI</h2>
+
+<label>Deine Hand (z.B. Ah Kh)</label>
+<input id="hand" placeholder="Ah Kh">
+
+<label>Community Cards (z.B. Qs Jd 2c)</label>
+<input id="board" placeholder="Qs Jd 2c">
+
+<label>Pot Größe</label>
+<input id="pot" type="number" placeholder="100">
+
+<label>Zu callender Einsatz</label>
+<input id="bet" type="number" placeholder="20">
+
+<button onclick="decide()">Entscheidung berechnen</button>
+
+<div class="result" id="result"></div>
+
+<script src="pokerAI.js"></script>
+</body>
+</html>
